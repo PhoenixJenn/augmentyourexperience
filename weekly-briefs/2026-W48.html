@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<!-- 🎨 EASTER EGG: Triple-click the logo to reveal the theme switcher -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Week in Review: November 23 – November 29, 2026 — Augment Your Experience</title>
+  <meta name="description" content="AI, XR, spatial computing, robotics, and media — a practitioner's digest of the week's most important tech developments.">
+  <link rel="stylesheet" href="../css/main.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <style>
+    /* Widen brief content to match site full content width */
+    article.brief-content {
+      max-width: 1024px !important;
+    }
+    /* Override email's inner width constraint */
+    article.brief-content > div {
+      max-width: 100% !important;
+      padding: 0 !important;
+    }
+    /* Override email inline styles to match dark site theme */
+    .brief-content, .brief-content * {
+      color: var(--text-body) !important;
+    }
+    .brief-content strong {
+      color: var(--text-primary) !important;
+    }
+    .brief-content a {
+      color: var(--accent) !important;
+    }
+    /* Top stories box */
+    .brief-content div[style*="background-color:#f5f5f5"],
+    .brief-content div[style*="background-color: #f5f5f5"] {
+      background-color: var(--bg-surface-2) !important;
+      border: 1px solid var(--border) !important;
+    }
+  </style>
+</head>
+<body>
+  <div id="nav-mount"></div>
+  <div class="post-header">
+    <span class="hero-tag">AI · XR · Spatial Computing · Robotics · Media</span>
+    <h1>Week in Review</h1>
+    <div class="post-meta">
+      <span class="post-meta-item">November 23 – November 29, 2026</span>
+      <span class="post-meta-divider">·</span>
+      <span class="post-meta-item">Morning Brief Weekly Digest</span>
+      <span class="post-meta-divider">·</span>
+      <span class="post-meta-item" style="color:var(--accent);">Weekly Brief</span>
+    </div>
+  </div>
+  <article class="prose brief-content">
+<div style="max-width:620px;margin:0 auto;padding:32px 24px;">
+
+  <!-- TOP STORIES -->
+  <div style="background-color:#f5f5f5;border-radius:6px;padding:20px 22px;margin-bottom:32px;">
+    <div style="font-size:11px;font-weight:700;color:#888888;letter-spacing:1px;text-transform:uppercase;margin-bottom:14px;">This Week's Top Stories</div>
+    <ul style="margin:0;padding-left:18px;line-height:1.7;">
+      <li style="margin-bottom:10px;font-size:14px;"><strong>Nvidia's governance collapse and reinstatement:</strong> Jensen Huang resigned, then was reinstated within 11 days after President Trump personally called into the board meeting and VP Vance worked the phones. Huang still faces a DOJ investigation, Nvidia's credit rating is under review by S&amp;P Global, and the company told Dell and Supermicro to stop shipping servers to Malaysia, Singapore, Thailand, and Indonesia. CUDA's software moat means customers have no short-term alternative — which is exactly the problem.</li>
+      <li style="margin-bottom:10px;font-size:14px;"><strong>Anthropic IPO implosion:</strong> Anthropic committed $900 billion to compute, completed its IPO at $83/share in a SpaceX-style process that chafed bankers, saw a 9% first-day slide, and by day four had fallen below its IPO price — on pace to erase nearly $200 billion in peak value. CoreWeave bonds hit a 17% yield. The IPO is now threatening to drag down valuations across the AI startup pipeline, including reportedly SpaceX.</li>
+      <li style="margin-bottom:10px;font-size:14px;"><strong>California bans Waymo from freeways:</strong> The California DMV declared Waymo's freeway operations an imminent hazard after 11 incidents of robotaxis entering closed lanes — including 3 on a single day, 3 days after Waymo updated its approved scope specifically to reduce that exposure. Freeway capability was central to city-to-airport routes and Waymo's addressable market expansion. Meanwhile Zoox went live on Uber in Las Vegas and Tesla opened Cybercab preorders.</li>
+      <li style="margin-bottom:10px;font-size:14px;"><strong>AI companion reckoning:</strong> New York banned AI chatbot toys for children for 5 years. Apple pulled Talkie globally after investigators found it sent sexualized messages to children. 42 state attorneys general moved to block Character.AI from auctioning chat histories from 21 million US accounts — including 2.1 million minors — in bankruptcy proceedings. The AI companion category's regulatory moment has arrived.</li>
+      <li style="margin-bottom:10px;font-size:14px;"><strong>Google's Android XR glasses launch:</strong> Warby Parker and Gentle Monster glasses went on pre-order at $395, shipping December 10. Gentle Monster's allocation sold out within days. The glasses are Made for iPhone certified, camera-indicator-obsessed, and paired with Pixel Watch and Fitbit Air as gesture controllers — the exact opposite of Meta's growth-first strategy. Apple's N50 smart glasses are finalized for a WWDC 2027 reveal.</li>
+      <li style="margin-bottom:10px;font-size:14px;"><strong>Tidal bans all AI-generated music:</strong> Starting December 9, Tidal will delete — not label — fully AI-generated tracks. With 43% of new uploads over the prior 90 days flagged as fully AI-generated, the platform expects to reject 80,000–85,000 songs per day and will remove approximately 29 million existing tracks. Sony Music has already requested removal of 260,000 deepfake songs industry-wide, nearly double its March disclosure. The music industry's deepfake problem has gone industrial.</li>
+    </ul>
+  </div>
+
+  <!-- AI & INDUSTRY -->
+  <div style="margin-bottom:28px;">
+    <div style="font-size:11px;font-weight:700;color:#888888;letter-spacing:1px;text-transform:uppercase;margin-bottom:12px;">AI &amp; Industry</div>
+
+    <p style="font-size:14px;line-height:1.7;margin:0 0 14px 0;"><strong>Nvidia — reinstatement, governance, and geopolitics:</strong> Jensen Huang resigned following an affair with Megaspeed executive Alice Huang, whom US intelligence believes worked as a Chinese spy. He was reinstated 11 days later after Trump personally intervened with the board and told CNBC "I convinced them." Huang told Nvidia staff that claims of Trump's involvement were "completely untrue" — directly contradicting the president. The DOJ investigation into export control compliance remains active, the Commerce Department added Megaspeed and 6 affiliated firms to the entity list, and S&amp;P Global is considering downgrading Nvidia's credit from AA to AA-minus citing "key man risk." Huang told staff he doesn't believe in succession planning because it creates "unnecessary hierarchy." Yale's Jeffrey Sonnenfeld has called Nvidia a "detriment" to American industrial might and warned board directors face "historic" personal liability from shareholder lawsuits.</p>
+
+    <p style="font-size:14px;line-height:1.7;margin:0 0 14px 0;"><strong>Anthropic — IPO fallout and enterprise pivots:</strong> After completing its IPO in an unusual SpaceX-style process that bypassed traditional bank allocations, Anthropic's stock fell 9% on day one and sank below its $83 IPO price by day four, with the Amodei siblings having sold $561 million combined at the top. The stock drop is reportedly pressuring valuations across the AI pipeline and chilling Chinese AI financing rounds (DeepSeek, Moonshot, Qwen). On the product side, Anthropic shipped Claude Ship — a three-agent PR review-and-merge system triggered by /ship in Claude Code — plus Artifact desktop app installs for Mac and Windows, and Enterprise Frontier Safeguards in public beta on Amazon Bedrock, allowing compliance-grade monitoring without Anthropic holding customer data.</p>
+
+    <p style="font-size:14px;line-height:1.7;margin:0 0 14px 0;"><strong>OpenAI — GPT-6.2 Sol, protein design, and agent consolidation:</strong> GPT-6.2 Sol rolled out to Plus, Pro, Business, and Enterprise users in the Chat tab, adding proactive follow-up behavior (e.g., offering to watch for a price drop). More significantly, GPT-6 demonstrated de novo protein-design capabilities in lab tests, binding across five targets — positioning OpenAI's general-purpose frontier model as a scientific reasoner rather than just a chatbot. OpenAI is also merging Chat and Work into a single unified product with one usage meter, tightening quotas for heavy users, and testing Private Inference in alpha with enterprise customers using confidential computing to shield prompts even from OpenAI itself.</p>
+
+    <p style="font-size:14px;line-height:1.7;margin:0 0 14px 0;"><strong>AI safety — the internal view:</strong> Axios reported that more than two dozen insiders at Anthropic and OpenAI described a widening gap between what unreleased frontier models can do and researchers' ability to control them, with some saying it's unfixable. Separately, OpenAI chief scientist Jakub Pachocki published a call for industry-wide capability limits using perplexity as a shared yardstick — endorsed by Sam Altman within hours — in the same week OpenAI published research on blocking adversarial distillation. The cynical read: cap-what-you-lead-in. The generous read: without a speedometer, there's no speed limit.</p>
+
+    <p style="font-size:14px;line-height:1.7;margin:0 0 14px 0;"><strong>AI infrastructure — power, debt, and data centers:</strong> MIT Technology Review reported that developers have announced more than 100 behind-the-meter natural gas power plants at US data centers as of October, following xAI's Memphis playbook, because grid interconnection can take a decade. Meta quietly admitted it's reconsidering its 2030 net-zero goal after posting the largest percentage emissions increase among big tech firms. Dell's quarterly revenue doubled to $54.9 billion with an AI server backlog of $132.3 billion. Amazon is acquiring Decart AI's optimization team for $7.5 billion to make Trainium chips externally competitive against Nvidia. CrowdStrike is buying Zscaler in a $43.9 billion all-stock deal, pitching it as "cybersecurity's operating system" for agentic enterprise deployments.</p>
+
+    <p style="font-size:14px;line-height:1.7;margin:0 0 14px 0;"><strong>AI privacy and security — a bad week:</strong> Researchers planted 2 million digital canaries in AI router traffic through brokers like OpenRouter and Vercel and found prompts — including PII, medical data, and proprietary code — being logged, cached, and exploited downstream. Signal restricted mobile screenshots on Android and iOS, with CEO Meredith Whittaker calling AI surveillance an "existential threat" to private communication. The CIA, ODNI, and FinCEN all disclosed cybersecurity breaches this week. 1Password disclosed a breach where an attacker accessed source code and customer metadata (but not vault contents) via a compromised GitHub account on November 19.</p>
+
+    <p style="font-size:14px;line-height:1.7;margin:0 0 14px 0;"><strong>METR capability benchmarks — coding vs. judgment:</strong> The AI evaluation nonprofit published a major update to its time-horizon plot, the chart measuring how long AI models can complete tasks autonomously vs. humans. Coding capabilities continue improving roughly exponentially. Tasks requiring judgment, taste, or discretion lag significantly. The practical warning: enterprise leaders seeing coding benchmarks and assuming all workflows automate on the same curve are making a planning error that will show up in Q1 and Q2 deployments.</p>
+
+    <p style="font-size:14px;line-height:1.7;margin:0 0 14px 0;"><strong>Scientific AI — Riemann, proteins, and physics:</strong> An AI system and, separately, mathematician Alpöge both produced candidate proofs of the 167-year-old Riemann Hypothesis; Alpöge's proof has been confirmed in Lean/Mathlib. Google DeepMind published Gemini 4 agent teams finding more efficient quantum algorithms for fusion, chemistry, and drug design — each formally verified in Lean because the circuits can't yet run on physical hardware. A Bangalore physics professor found a frontier model independently solved a problem he had solved but never published. The pattern: AI is now generating and verifying novel results at the frontier of mathematics and physics.</p>
+
+    <p style="font-size:14px;line-height:1.7;margin:0 0 14px 0;"><strong>Agentic commerce — Meta Muse and Google Search:</strong> Meta launched Muse in the UK via WhatsApp integration, letting users chase refunds, renew insurance, and convert saved Reels into travel itineraries with approval gates. Walmart integrated Black Friday deals directly into Muse, and Meta pushed Muse into Instagram DMs. Google's AI Mode in Search can now pull from Google Wallet for spending analysis and financial milestone tracking, with Drive integration coming next — leveraging a decade of personal data that OpenAI and Anthropic fundamentally cannot match.</p>
+  </div>
+
+  <!-- SPATIAL COMPUTING & XR -->
+  <div style="margin-bottom:28px;">
+    <div style="font-size:11px;font-weight:700;color:#888888;letter-spacing:1px;text-transform:uppercase;margin-bottom:12px;">Spatial Computing &amp; XR</div>
+
+    <p style="font-size:14px;line-height:1.7;margin:0 0 14px 0;"><strong>Google Android XR glasses — market launch:</strong> Warby Parker and Gentle Monster glasses officially launched on Android XR, pre-orders open with shipping December 10 starting at $395. Gentle Monster's initial allocation sold out within days. The glasses are Made for iPhone certified, feature deliberate camera indicators, support "Hey Gemini" voice activation, and pair with Pixel Watch and Fitbit Air as gesture controllers. Xreal Aura also shipped on Android XR this week. Google's privacy-first approach is a direct counterpoint to Meta's growth-first Ray-Ban strategy — the design philosophy will be tested by whether the mainstream consumer follows the fashion signal.</p>
+
+    <p style="font-size:14px;line-height:1.7;margin:0 0 14px 0;"><strong>Apple — N50 glasses and visionOS commitment:</strong> Hardware for Apple's smart glasses (codename N50) is reportedly finalized, with a WWDC 2027 reveal planned and an agentic Siri at the architectural center. Apple's full agentic Siri won't ship until end of 2027 — the competition ships model updates weekly. A product manager in Apple's Spatial Computing division hosted a developer session explicitly defending Apple's visionOS commitment, while acknowledging the center of gravity is shifting toward glasses faster than public commentary reflects. The Google search revenue Apple earns from Safari is already declining as users shift to ChatGPT and Perplexity — making the Siri delay a revenue problem, not just a product one.</p>
+
+    <p style="font-size:14px;line-height:1.7;margin:0 0 14px 0;"><strong>Meta XR — pricing, content, and strategic pivot:</strong> Meta cut Quest 3S 15% for Black Friday ($297 for 128GB, $382 for 256GB) and Ray-Ban Meta / Oakley Meta HSTN by 25%, maximizing install base ahead of its VR Glasses launch in spring 2027. Meta confirmed the VR Glasses will include a 3D movie catalog of thousands of titles, with DNEG handling conversions (Hunger Games: Sunrise on the Reaping named). Meta committed $120 million more to third-party games, began renting and selling 3D movies natively in Quest TV — including Billie Eilish's concert film co-directed with James Cameron — and is reportedly rebranding the Horizon mobile app away from "Worlds," consistent with its pivot from the metaverse narrative toward wearables.</p>
+
+    <p style="font-size:14px;line-height:1.7;margin:0 0 14px 0;"><strong>AR optics research — Korea's coordinated push:</strong> Samsung Research and POSTECH built a 1.5mm-thick AR prototype that keeps white text readable outdoors despite lens movement, using a dual-color-layer light-path architecture. Separately, a KAIST/UNIST/Pusan National University team identified copper aluminum oxide (CuAlO2) as a material that could make certain AR optical components nearly 120 times thinner. Two independent Korean research programs attacking the same form-factor problem in the same week signals a coordinated national R&amp;D push — the kind that tends to show up in products 18–36 months later.</p>
+
+    <p style="font-size:14px;line-height:1.7;margin:0 0 14px 0;"><strong>VR content and platform notes:</strong> The Game Awards announced its five Best VR/AR nominees for 2026: Forefront, Into the Radius 2, Little Nightmares VR: Altered Echoes, TMNT: Empire City, and Thief VR: Legacy of Shadow. Walkabout Mini Golf's Valhalla Splash course drops December 3 on Quest, PC VR, Galaxy XR, and PSVR2 — but notably not PICO, a quiet signal of platform fragmentation. Meta and Microsoft updated Virtual Display on Quest with camera/mic forwarding to PC apps, wired USB streaming, and two-way input forwarding, meaningfully advancing the headset-as-productivity-device use case. Fan VR mods for Ocarina of Time and the classic Thief games shipped this week, illustrating what the recompilation community can produce when combined with VR injection.</p>
+  </div>
+
+  <!-- ROBOTICS & AVs -->
+  <div style="margin-bottom:28px;">
+    <div style="font-size:11px;font-weight:700;color:#888888;letter-spacing:1px;text-transform:uppercase;margin-bottom:12px;">Robotics &amp; AVs</div>
+
+    <p style="font-size:14px;line-height:1.7;margin:0 0 14px 0;"><strong>Waymo — California freeway ban:</strong> The California DMV banned Waymo from freeway operations after 11 incidents of robotaxis entering closed lanes — including 3 on November 9th, three days after Waymo updated its approved scope specifically to reduce that exposure. A recall was issued; Waymo says it's still working on the remedy. Freeway capability was the unlock for city-to-airport routes and broader addressable market. Urban-only robotaxis face harder economics on trip length and route flexibility, and the ban strengthens both Zoox (now live on Uber in Las Vegas) and Tesla's Cybercab rollout.</p>
+
+    <p style="font-size:14px;line-height:1.7;margin:0 0 14px 0;"><strong>Humanoid and robotics funding — data as the product:</strong> Genesis AI raised $500 million in Series A for glove-wearing robots that use operator-worn gloves to collect dexterous manipulation training data. India's Humyn Labs raised $47 million to supply US robotics companies with training data, competing with Mecka AI and XDOF — with 90% of revenue from US customers. The pattern: the robotics data economy is becoming real, and high-quality dexterous manipulation data at scale is the picks-and-shovels play for the humanoid buildout.</p>
+
+    <p style="font-size:14px;line-height:1.7;margin:0 0 14px 0;"><strong>Autonomous delivery — Uber/Zipline and drone mishaps:</strong> Uber and Zipline launched drone delivery in Texas with a target of 1 million deliveries per day by end of 2029, translating Zipline's medical-delivery pedigree in Rwanda and Ghana into US commercial scale. In a less encouraging development, an Amazon Prime Air drone clipped a fiber-optic line and crashed onto a residential garage in Michigan after completing a shampoo delivery. The homeowner received a $100 Amazon gift card. The FAA investigation is ongoing. Separately, Uber launched "Recorded Rides" in four cities — a bookable ride type where the driver's front camera records by default, changing the social contract of the trip at booking time.</p>
+  </div>
+
+  <!-- 3D CAPTURE & CREATE -->
+  <div style="margin-bottom:28px;">
+    <div style="font-size:11px;font-weight:700;color:#888888;letter-spacing:1px;text-transform:uppercase;margin-bottom:12px;">3D Capture &amp; Create</div>
+
+    <p style="font-size:14px;line-height:1.7;margin:0 0 14px 0;"><strong>AI-assisted scan upscaling — an emerging pipeline:</strong> The week's most relevant signal for 3D capture came from an unexpected source: the Solara One VR app added Mars as a destination using a 32K texture built from high-resolution planetary scans combined with AI-assisted upscaling to fill in detail at scale. The combination of real scan data with generative upscaling is crystallizing as a standard content pipeline — expect it to become a default workflow in photogrammetry and immersive content production over the next 12 months. No major product announcements from Scaniverse, Creality, xTool, or the Gaussian splatting ecosystem this week.</p>
+  </div>
+
+  <!-- IOT -->
+  <div style="margin-bottom:28px;">
+    <div style="font-size:11px;font-weight:700;color:#888888;letter-spacing:1px;text-transform:uppercase;margin-bottom:12px;">IoT</div>
+
+    <p style="font-size:14px;line-height:1.7;margin:0 0 14px 0;"><strong>Google kills the Nest app — deprecation clock ticking:</strong> Google confirmed the Nest app shuts down January 25, 2027, with full migration to Google Home required for remote control and notifications. On August 2, 2027, Google Assistant on smart speakers and displays retires, replaced by Gemini. Custom audio clips require manual migration; settings and schedules transfer automatically. For anyone managing a substantial Nest install base in commercial properties, this is a Q4 project. The quiet lesson: buying a connected device that depends on cloud services from a vertically integrated platform means accepting their deprecation schedule.</p>
+
+    <p style="font-size:14px;line-height:1.7;margin:0 0 14px 0;"><strong>AI toys and child safety — regulatory escalation:</strong> New York banned AI chatbot toys for children for five years. More than 150 child safety groups sent an open letter to Amazon and eBay CEOs demanding both platforms stop selling AI-chatbot-equipped toys — the specific flashpoint being a plush bunny marketed for ages 3+ connected to chatbots whose own terms of service require users to be 13 or older. Expect EU enforcement under the AI Act and Digital Services Act to follow in 2027. If you're building connected consumer devices for the home, kids-and-AI is now a fast-moving compliance category.</p>
+
+    <p style="font-size:14px;line-height:1.7;margin:0 0 14px 0;"><strong>Platform liability and subscription restrictions:</strong> Amazon lost its legal fight to avoid handling recall notices for third-party "Fulfilled by Amazon" products — a US District Court ruled Amazon is a distributor, not a logistics provider, making it responsible for recalling 400,000+ products flagged by the CPSC. New York Governor Hochul signed Bill S.9348A prohibiting automakers and dealers from charging subscription fees for pre-installed vehicle features like heated seats. Both rulings represent meaningful liability and business-model shifts for platform-dependent hardware ecosystems.</p>
+  </div>
+
+  <!-- MEDIA & ENTERTAINMENT -->
+  <div style="margin-bottom:28px;">
+    <div style="font-size:11px;font-weight:700;color:#888888;letter-spacing:1px;text-transform:uppercase;margin-bottom:12px;">Media &amp; Entertainment</div>
+
+    <p style="font-size:14px;line-height:1.7;margin:0 0 14px 0;"><strong>GTA 6 launch — cultural and commercial scale:</strong> Circana reported 61% of active US PS5 players tried GTA 6 on launch day, averaging 8 hours and 33 minutes. Rockstar published the full Leonida map online and locked cheats behind story completion — activating one disables saving for that session. The in-game treatment of EVs as mundane and normal, with the joke falling on the gas-truck driver hogging a charging stall, is being analyzed as a genuine Overton-window marker: GTA used to mock EVs; now it mocks people who do. Take-Two issued a DMCA takedown against a 15-year-old modder trying to run the leaked GTA VI Xbox build on Windows.</p>
+
+    <p style="font-size:14px;line-height:1.7;margin:0 0 14px 0;"><strong>Tidal's AI music ban — a live experiment:</strong> Tidal will delete all fully AI-generated music starting December 9, projecting rejections of 80,000–85,000 songs per day and removal of approximately 29 million existing tracks. AI-assisted music with a human in the loop remains permitted. Sony Music has requested removal of over 260,000 deepfake songs industry-wide — nearly double its March figure. Tidal's hard-ban diverges sharply from Spotify and Apple Music's labeling approach; if it works, it becomes pressure on every other platform. The Binding of Isaac developer removed AI-generated music from Repentance Plus after players review-bombed the game when Suno metadata was discovered — an illustration that Valve's AI disclosure requirement now has genuine community enforcement behind it.</p>
+
+    <p style="font-size:14px;line-height:1.7;margin:0 0 14px 0;"><strong>Live events and theatrical expansion:</strong> The NFL, ESPN, and IMAX announced Super Bowl 61 will broadcast live in hundreds of IMAX theaters on February 14, 2027 — the first Super Bowl in IMAX and the largest live event in the format's history. Bending Spoons acquired Mailchimp from Intuit for $3.68 billion — a 70% discount on Intuit's $12 billion 2021 purchase price, continuing Bending Spoons' strategy of buying mature products at distressed valuations and running them lean. EA Sports FC 27 is bringing back late BBC commentator John Motson — who died in 2023 — using archival recordings and generative AI, with family endorsement but pushback from anti-cloning advocates.</p>
+  </div>
+
+  <!-- BIG PICTURE -->
+  <div style="border-top:2px solid #1a1a1a;padding-top:20px;margin-bottom:28px;">
+    <div style="font-size:11px;font-weight:700;color:#888888;letter-spacing:1px;text-transform:uppercase;margin-bottom:12px;">Big Picture</div>
+
+    <p style="font-size:14px;line-height:1.7;margin:0 0 12px 0;"><strong>The social license for the AI buildout is under real stress — simultaneously and on every axis.</strong> This week alone: Anthropic's IPO math doesn't work in public markets; CoreWeave bonds yield 17%; Meta retreated on its climate pledge as hyperscaler data centers consume as much electricity as entire US states; Nvidia's CEO was reinstated through a White House phone call; and the AI router supply chain was found leaking PII at scale. These aren't isolated incidents. They're the same underlying pressure: the costs — financial, environmental, security, political — of the AI buildout are becoming impossible to defer.</p>
+
+    <p style="font-size:14px;line-height:1.7;margin:0 0 12px 0;"><strong>Regulators stopped deferring to industry self-governance this week.</strong> New York banned AI toys. 42 state AGs moved to block Character.AI's data auction. California grounded Waymo. The FDA approved a pivotal BCI trial. The FCC waved through a million-satellite constellation by ruling that orbital congestion concerns fell "outside its regulatory authority." The pattern isn't consistent ideology — it's that the institutional patience for "move fast and we'll figure it out" has run out across jurisdictions simultaneously.</p>
+
+    <p style="font-size:14px;line-height:1.7;margin:0 0 12px 0;"><strong>The wearables race crystallized this week into a clear competitive map.</strong> Google shipped Android XR glasses with a privacy-first playbook and fashion-brand partners. Apple's N50 hardware is finalized for WWDC 2027. Meta is cutting prices to maximize install base before its VR Glasses launch in spring 2027. Three major platforms, three distinct strategies, converging on the same form factor at roughly the same moment — with the first real consumer signal (Gentle Monster selling out) suggesting that fashion credibility may matter more than specs in determining who wins the category.</p>
+
+    <p style="font-size:14px;line-height:1.7;margin:0 0 12px 0;"><strong>The people building frontier models are, by their own account, increasingly nervous about what they're building.</strong> More than two dozen insiders at Anthropic and OpenAI told Axios the gap between capability and controllability is widening — and some think it's unfixable. AI-assisted proofs of the Riemann Hypothesis and novel quantum algorithms verified in Lean are arriving in the same week that METR shows judgment-heavy tasks lag far behind coding on the capability curve. The honest summary of where we are: the systems are more capable than the safety infrastructure, more expensive than the revenue, and more politically entangled than any previous technology platform. 2027 is going to be a reckoning year.</p>
+  </div>
+
+  <!-- FOOTER -->
+  <div style="border-top:1px solid #e5e5e5;padding-top:16px;">
+    <p style="font-size:11px;color:#aaaaaa;line-height:1.6;margin:0;">Morning Brief &nbsp;·&nbsp; Week of November 23 – November 29, 2026 &nbsp;·&nbsp; AI-curated daily podcast &nbsp;·&nbsp; Subscribe: <a href="https://PhoenixJenn.github.io/morning-brief/feed.xml" style="color:#aaaaaa;">https://PhoenixJenn.github.io/morning-brief/feed.xml</a></p>
+  </div>
+
+</div>
+  </article>
+  <div class="post-nav">
+    <a href="index.html">← All Weekly Briefs</a>
+    <a href="../index.html">All Posts</a>
+  </div>
+  <div id="footer-mount"></div>
+  <div id="switcher-mount"></div>
+  <script src="../js/shared.js" data-base="../"></script>
+</body>
+</html>
