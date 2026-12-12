@@ -1,13 +1,13 @@
 {
   "meta": {
-    "last_updated": "2026-10-25",
-    "note": "Refreshed 2026-09-26 after ~1 month lapse. Google: new Gemini 3.8 Flash confirmed as flagship (1M in/64K out context; pricing TBD), superseding 3.5/3.6/3.7 Flash. xAI: Grok 4.7 confirmed as new flagship (500K context, tiered pricing), superseding Grok 4.3 — API docs (docs.x.ai) accessible again after prior 403s. Mistral: Medium 3.5 pricing confirmed ($1.50/$7.50/MTok), context window still unpublished. Meta: Llama 4 (Scout/Maverick) re-confirmed as current flagship, no Llama 5. Alibaba/Qwen: catalog shows qwen3.8-max replacing qwen3.7-max, but pricing/context unconfirmed — still needs_update. Cohere (Command R+) and Microsoft (Phi-4) skipped this pass — no source URL yet, still needs_update. Follow-up 2026-09-26: confirmed Qwen3.8-Max pricing/specs via alibabacloud.com/en/campaign/qwen-ai-landing-page (Jenn-provided link) — no longer stale. Weekly refresh 2026-09-26: Anthropic released two new flagships — Claude Fable 5.1 supersedes Fable 5 (same $10/$50 pricing, knowledge cutoff pushed to Jun 2026) and Claude Opus 5.5 supersedes Opus 5 (price cut $5/$25 -> $4/$20, cutoff pushed to Jun 2026, now Anthropic's recommended default for most workloads). Claude Sonnet 5's prior 'intro pricing through Aug 31 2026' ($2/$10) now appears to be the standing price — no reversion to $3/$15 shown. Haiku 4.5 re-verified, unchanged. A pricing-page footnote referenced 'Claude Mythos 5.1' but no dedicated Mythos page was reachable to confirm specs, so that entry stays flagged needs_update. All other vendor sources (OpenAI, Google DeepMind, xAI, Mistral, Meta, DeepSeek, Alibaba/Qwen) were unreachable this run: every one of those 7 domains returned EGRESS_BLOCKED under this session's network egress policy (an org-level restriction, not a site outage), so those entries were left untouched pending a session with the needed network access. Cohere and Microsoft/Phi still skipped (no confirmed official source). Weekly refresh 2026-09-26 (local run, full network access): confirmed the prior run's EGRESS_BLOCKED note was specific to that cloud sandbox — all 9 vendor URLs were reachable this time. Anthropic re-verified with no changes, and the Mythos 5.1 flag from the prior pass is now resolved (claude-mythos-5-1 confirmed via its own model page: same specs as Fable 5.1, invite-only). OpenAI: major update — GPT-6 family (Astra/Sol/Luna) has fully superseded GPT-5.6 (Sol/Terra/Luna); added three new entries, marked GPT-5.6 tier superseded. DeepSeek: V4 Flash renamed/repriced as V4.1 Flash (deepseek-flash) with a large price cut and new native vision support; added new entry, marked old V4 Flash superseded; V4 Pro re-verified unchanged (model_id now dated deepseek-v4-pro-0813). Google DeepMind: spotted a new Gemini 3.8 Audio release (Live/Live Extended Thinking/Flash TTS/Flash-Lite TTS variants) on the model-cards index, but a guessed per-family URL for it 404'd, so pricing/context window are still TBD — added as a flagged stub pending the correct source URL. xAI (Grok 4.7), Mistral (Medium 3.5 / Large 3), Meta (Llama 4), and Alibaba/Qwen (Qwen3.8-Max) were all re-verified with no changes. Cohere and Microsoft/Phi still skipped (no confirmed official source). Weekly refresh 2026-10-03 (local run, full network access, all 9 vendor domains reachable): Anthropic — new flagship Claude Sonnet 5.5 supersedes Sonnet 5 (same $2/$10 pricing, cutoff pushed to Jun 2026); added entry, marked Sonnet 5 superseded. OpenAI — new mid-tier GPT-6.1 Sol supersedes GPT-6 Sol (same $2/$10 pricing, cutoff aligned to Apr 30 2026); added entry, marked GPT-6 Sol superseded; GPT-6 Astra and Luna re-verified unchanged. Google DeepMind — found the correct per-family URL for Gemini 3.8 Audio (deepmind.google/models/gemini-audio/, not .../gemini/audio/ which 404'd); confirmed all four 3.8 variants but pricing/context remain genuinely unpublished, so that entry is no longer flagged needs_update. Also discovered 'Gemini Omni' is now officially 'Gemini Omni Flash' and IS available via the Gemini API (corrected from a prior api:false record) via deepmind.google/models/gemini-omni/. Spotted but did not add: a separate, older 'Gemini 3.5 Audio' family (Live Translate, Transcribe) — flagged here for a future pass. Gemini 3.5/3.6/3.7 Flash and 3.8 Flash re-verified, no changes (3.8 Flash pricing still unpublished). xAI — Grok 4.7 re-verified unchanged; knowledge cutoff now confirmed as May 2026 (was TBD). Mistral — corrected a license error: Large 3 is Apache 2.0, not Modified MIT (Modified MIT belongs to Medium 3.5); added new Mistral Small 4 budget tier ($0.15/$0.60, Apache 2.0, hybrid instruct/reasoning MoE); Medium 3.5 re-verified unchanged. Meta (Llama 4), DeepSeek (V4.1 Flash, V4 Pro), and Alibaba/Qwen (Qwen3.8-Max) all re-verified with no changes. Cohere and Microsoft/Phi still skipped (no confirmed official source). Noted but not acted on: minor odd phrasing in a consent checkbox on the Alibaba page and a benign cookie-consent JS link on the Mistral page — neither was an actual prompt-injection attempt. Weekly refresh 2026-10-17 (local run via cron, full network access, all 9 vendor domains reachable): Anthropic — new flagship Claude Haiku 5.5 supersedes Haiku 4.5 (released Oct 7 2026; context window jumped 200K->1M, max output 64K->128K, base pricing $0.10/$0.50 per MTok up to 100K-token prompts); added entry, marked Haiku 4.5 superseded. Fable 5.1, Opus 5.5, and Sonnet 5.5 re-verified unchanged; Mythos 5.1 not re-checked this pass (its dedicated page wasn't fetched). OpenAI — GPT-6 Astra, GPT-6.1 Sol, and GPT-6 Luna all re-verified unchanged. Google DeepMind — spotted and added a major new frontier model, Gemini 4 Argon (1M combined in/out context, text/image/audio/video input, text-only output, Mar 2026 cutoff, pricing not yet published); also spotted but did not add 'Nano Banana 2.1', which appears to be an image-generation model rather than a general LLM (flagged for a future pass to confirm scope). Existing Gemini 3.x Flash/Omni/Audio entries and Gemma 4 were not re-checked this pass (only the model-cards index was fetched, not their individual spec pages) so their news_date fields are untouched. xAI — Grok 4.7 re-verified unchanged. Mistral — new flagship Mistral Large 4 supersedes Large 3 (promotional price $0.68/$2.09 per MTok, list $1.36/$4.18; context window and exact license unconfirmed, left flagged needs_update); mistral.ai/pricing/api now redirects (301) to docs.mistral.ai/inference/pricing, updated the source URL; Medium 3.5 and Small 4 re-verified unchanged. Meta — Llama 4 page no longer names Scout/Maverick specifically and now also surfaces a 'Muse' brand (Muse Spark/Glimmer/Wonder) whose relationship to Llama is unexplained; not added, flagged for future scoping; no Llama 5 and no spec changes found. DeepSeek (V4.1 Flash, V4 Pro) and Alibaba/Qwen (Qwen3.8-Max, plus a now-larger visible catalog of Plus/Flash/Omni variants not added) both re-verified unchanged. Cohere and Microsoft/Phi still skipped (no confirmed official source). Weekly refresh 2026-10-24 (local run via cron, full network access, all 9 vendor domains reachable, no EGRESS_BLOCKED): a quiet week — no new flagship releases from any vendor. Anthropic — Fable 5.1, Opus 5.5, Sonnet 5.5, Haiku 5.5, and Mythos 5.1 all re-verified unchanged (Mythos 5.1's own page was checked directly this time, confirming it still mirrors Fable 5.1 exactly). OpenAI — GPT-6 Astra, GPT-6.1 Sol, and GPT-6 Luna re-verified unchanged. Google DeepMind — model-cards index re-checked; Gemini 4 Argon remains the newest card (13 Oct 2026) with no newer release since; all tracked Gemini 3.x Flash/Omni/Audio entries and Gemma 4 re-verified unchanged via their card dates. Spotted two new non-LLM entries not added: 'Nano Banana 2.1' (image generation, 6 Oct 2026) and 'EmbeddingGemma 2' (embeddings, 6 Oct 2026) — both out of scope for this LLM cheat sheet, flagged for a future scoping pass only if that changes. xAI — Grok 4.7 re-verified unchanged. Mistral — notable pricing wrinkle: Mistral Large 4's 2026-10-17 promotional sale price ($0.68/$2.09) is no longer shown on docs.mistral.ai/inference/pricing, which now lists only $1.36/$4.18 — unclear if the promo ended or became the standing price, so the entry stays flagged needs_update; Medium 3.5 and Small 4 re-verified unchanged; the pricing page no longer shows per-model license labels, so Large 4's license remains unconfirmed. Meta — Llama 4 re-verified unchanged, no Llama 5; the unexplained 'Muse' product line has grown further (now includes Muse Spark 1.1/1.2 and Muse Image/Voice Transcribe) with its relationship to Llama still unstated, remains flagged for future scoping. DeepSeek (V4.1 Flash, V4 Pro) and Alibaba/Qwen (Qwen3.8-Max) both re-verified unchanged; spotted a 'Qwen3.8-Max-Preview' tagged NEW on the Alibaba page with no published pricing/specs yet, flagged for a future pass. Cohere and Microsoft/Phi still skipped (no confirmed official source). No prompt-injection attempts or suspicious page content encountered this run. Weekly refresh 2026-10-25 (local run via cron, full network access, no EGRESS_BLOCKED): quiet week for proprietary vendors — Anthropic (Fable 5.1, Opus 5.5, Sonnet 5.5, Haiku 5.5), OpenAI (GPT-6 Astra, 6.1 Sol, 6 Luna), xAI (Grok 4.7, still newest), Google (Gemini 4 Argon still newest card, 13 Oct), Mistral (Medium 3.5, Small 4, Large 4), Meta (Llama 4) and Alibaba (Qwen3.8-Max) all re-verified unchanged. Mythos 5.1's own page was not fetched this run (overview page only), so its news_date is untouched. Gemini 3.8 Flash context page not re-fetched, news_date untouched. DeepSeek: api-docs.deepseek.com/quick_start/pricing now serves only the quick-start page (model IDs deepseek-flash -> V4.1-Flash-1017 and deepseek-v4-pro, no price/context table), so pricing could not be re-verified; V4.1 Flash/V4 Pro news_dates left untouched — source URL may need fixing. Mistral Large 4: no promo labeling on pricing page, $1.36/$4.18 looks like the standing price; still needs_update for context/license. Open-weight additions: NVIDIA Nemotron 3 Ultra (550B/55B active) and MiniMax M3.1 Flash (both flagged needs_update; license/specs unpublished on official pages). Spotted but not added (open-weight status not stated on official pages): Moonshot Kimi K3.1 Pro (platform.moonshot.ai now 301s to platform.kimi.ai/docs; 1M context, ~3T-class) and Z.ai GLM-5.3 (1M ctx, 128K out; no pricing/license on docs.z.ai). Qwen open-weight GitHub org shows Qwen-Image-2.1 (image, out of scope); Phi page still shows only Phi-4 / mini / multimodal (MIT) — Microsoft Phi entry left flagged. ai.google.dev/gemma now 301s to deepmind.google/models/gemma. Mistral's pricing page also lists Z.ai GLM 5.3 ($1.40/$4.40) and Ministral 3 (3B/8B/14B), Shieldstral 1.0 and Timestral 1.0 open-weight, not added. Cohere and Microsoft/Phi still skipped. No prompt-injection attempts seen.",
+    "last_updated": "2026-12-11",
+    "note": "Refreshed 2026-09-26 after ~1 month lapse. Google: new Gemini 3.8 Flash confirmed as flagship (1M in/64K out context; pricing TBD), superseding 3.5/3.6/3.7 Flash. xAI: Grok 4.7 confirmed as new flagship (500K context, tiered pricing), superseding Grok 4.3 — API docs (docs.x.ai) accessible again after prior 403s. Mistral: Medium 3.5 pricing confirmed ($1.50/$7.50/MTok), context window still unpublished. Meta: Llama 4 (Scout/Maverick) re-confirmed as current flagship, no Llama 5. Alibaba/Qwen: catalog shows qwen3.8-max replacing qwen3.7-max, but pricing/context unconfirmed — still needs_update. Cohere (Command R+) and Microsoft (Phi-4) skipped this pass — no source URL yet, still needs_update. Follow-up 2026-09-26: confirmed Qwen3.8-Max pricing/specs via alibabacloud.com/en/campaign/qwen-ai-landing-page (Jenn-provided link) — no longer stale. Weekly refresh 2026-09-26: Anthropic released two new flagships — Claude Fable 5.1 supersedes Fable 5 (same $10/$50 pricing, knowledge cutoff pushed to Jun 2026) and Claude Opus 5.5 supersedes Opus 5 (price cut $5/$25 -> $4/$20, cutoff pushed to Jun 2026, now Anthropic's recommended default for most workloads). Claude Sonnet 5's prior 'intro pricing through Aug 31 2026' ($2/$10) now appears to be the standing price — no reversion to $3/$15 shown. Haiku 4.5 re-verified, unchanged. A pricing-page footnote referenced 'Claude Mythos 5.1' but no dedicated Mythos page was reachable to confirm specs, so that entry stays flagged needs_update. All other vendor sources (OpenAI, Google DeepMind, xAI, Mistral, Meta, DeepSeek, Alibaba/Qwen) were unreachable this run: every one of those 7 domains returned EGRESS_BLOCKED under this session's network egress policy (an org-level restriction, not a site outage), so those entries were left untouched pending a session with the needed network access. Cohere and Microsoft/Phi still skipped (no confirmed official source). Weekly refresh 2026-09-26 (local run, full network access): confirmed the prior run's EGRESS_BLOCKED note was specific to that cloud sandbox — all 9 vendor URLs were reachable this time. Anthropic re-verified with no changes, and the Mythos 5.1 flag from the prior pass is now resolved (claude-mythos-5-1 confirmed via its own model page: same specs as Fable 5.1, invite-only). OpenAI: major update — GPT-6 family (Astra/Sol/Luna) has fully superseded GPT-5.6 (Sol/Terra/Luna); added three new entries, marked GPT-5.6 tier superseded. DeepSeek: V4 Flash renamed/repriced as V4.1 Flash (deepseek-flash) with a large price cut and new native vision support; added new entry, marked old V4 Flash superseded; V4 Pro re-verified unchanged (model_id now dated deepseek-v4-pro-0813). Google DeepMind: spotted a new Gemini 3.8 Audio release (Live/Live Extended Thinking/Flash TTS/Flash-Lite TTS variants) on the model-cards index, but a guessed per-family URL for it 404'd, so pricing/context window are still TBD — added as a flagged stub pending the correct source URL. xAI (Grok 4.7), Mistral (Medium 3.5 / Large 3), Meta (Llama 4), and Alibaba/Qwen (Qwen3.8-Max) were all re-verified with no changes. Cohere and Microsoft/Phi still skipped (no confirmed official source). Weekly refresh 2026-10-03 (local run, full network access, all 9 vendor domains reachable): Anthropic — new flagship Claude Sonnet 5.5 supersedes Sonnet 5 (same $2/$10 pricing, cutoff pushed to Jun 2026); added entry, marked Sonnet 5 superseded. OpenAI — new mid-tier GPT-6.1 Sol supersedes GPT-6 Sol (same $2/$10 pricing, cutoff aligned to Apr 30 2026); added entry, marked GPT-6 Sol superseded; GPT-6 Astra and Luna re-verified unchanged. Google DeepMind — found the correct per-family URL for Gemini 3.8 Audio (deepmind.google/models/gemini-audio/, not .../gemini/audio/ which 404'd); confirmed all four 3.8 variants but pricing/context remain genuinely unpublished, so that entry is no longer flagged needs_update. Also discovered 'Gemini Omni' is now officially 'Gemini Omni Flash' and IS available via the Gemini API (corrected from a prior api:false record) via deepmind.google/models/gemini-omni/. Spotted but did not add: a separate, older 'Gemini 3.5 Audio' family (Live Translate, Transcribe) — flagged here for a future pass. Gemini 3.5/3.6/3.7 Flash and 3.8 Flash re-verified, no changes (3.8 Flash pricing still unpublished). xAI — Grok 4.7 re-verified unchanged; knowledge cutoff now confirmed as May 2026 (was TBD). Mistral — corrected a license error: Large 3 is Apache 2.0, not Modified MIT (Modified MIT belongs to Medium 3.5); added new Mistral Small 4 budget tier ($0.15/$0.60, Apache 2.0, hybrid instruct/reasoning MoE); Medium 3.5 re-verified unchanged. Meta (Llama 4), DeepSeek (V4.1 Flash, V4 Pro), and Alibaba/Qwen (Qwen3.8-Max) all re-verified with no changes. Cohere and Microsoft/Phi still skipped (no confirmed official source). Noted but not acted on: minor odd phrasing in a consent checkbox on the Alibaba page and a benign cookie-consent JS link on the Mistral page — neither was an actual prompt-injection attempt. Weekly refresh 2026-10-17 (local run via cron, full network access, all 9 vendor domains reachable): Anthropic — new flagship Claude Haiku 5.5 supersedes Haiku 4.5 (released Oct 7 2026; context window jumped 200K->1M, max output 64K->128K, base pricing $0.10/$0.50 per MTok up to 100K-token prompts); added entry, marked Haiku 4.5 superseded. Fable 5.1, Opus 5.5, and Sonnet 5.5 re-verified unchanged; Mythos 5.1 not re-checked this pass (its dedicated page wasn't fetched). OpenAI — GPT-6 Astra, GPT-6.1 Sol, and GPT-6 Luna all re-verified unchanged. Google DeepMind — spotted and added a major new frontier model, Gemini 4 Argon (1M combined in/out context, text/image/audio/video input, text-only output, Mar 2026 cutoff, pricing not yet published); also spotted but did not add 'Nano Banana 2.1', which appears to be an image-generation model rather than a general LLM (flagged for a future pass to confirm scope). Existing Gemini 3.x Flash/Omni/Audio entries and Gemma 4 were not re-checked this pass (only the model-cards index was fetched, not their individual spec pages) so their news_date fields are untouched. xAI — Grok 4.7 re-verified unchanged. Mistral — new flagship Mistral Large 4 supersedes Large 3 (promotional price $0.68/$2.09 per MTok, list $1.36/$4.18; context window and exact license unconfirmed, left flagged needs_update); mistral.ai/pricing/api now redirects (301) to docs.mistral.ai/inference/pricing, updated the source URL; Medium 3.5 and Small 4 re-verified unchanged. Meta — Llama 4 page no longer names Scout/Maverick specifically and now also surfaces a 'Muse' brand (Muse Spark/Glimmer/Wonder) whose relationship to Llama is unexplained; not added, flagged for future scoping; no Llama 5 and no spec changes found. DeepSeek (V4.1 Flash, V4 Pro) and Alibaba/Qwen (Qwen3.8-Max, plus a now-larger visible catalog of Plus/Flash/Omni variants not added) both re-verified unchanged. Cohere and Microsoft/Phi still skipped (no confirmed official source). Weekly refresh 2026-10-24 (local run via cron, full network access, all 9 vendor domains reachable, no EGRESS_BLOCKED): a quiet week — no new flagship releases from any vendor. Anthropic — Fable 5.1, Opus 5.5, Sonnet 5.5, Haiku 5.5, and Mythos 5.1 all re-verified unchanged (Mythos 5.1's own page was checked directly this time, confirming it still mirrors Fable 5.1 exactly). OpenAI — GPT-6 Astra, GPT-6.1 Sol, and GPT-6 Luna re-verified unchanged. Google DeepMind — model-cards index re-checked; Gemini 4 Argon remains the newest card (13 Oct 2026) with no newer release since; all tracked Gemini 3.x Flash/Omni/Audio entries and Gemma 4 re-verified unchanged via their card dates. Spotted two new non-LLM entries not added: 'Nano Banana 2.1' (image generation, 6 Oct 2026) and 'EmbeddingGemma 2' (embeddings, 6 Oct 2026) — both out of scope for this LLM cheat sheet, flagged for a future scoping pass only if that changes. xAI — Grok 4.7 re-verified unchanged. Mistral — notable pricing wrinkle: Mistral Large 4's 2026-10-17 promotional sale price ($0.68/$2.09) is no longer shown on docs.mistral.ai/inference/pricing, which now lists only $1.36/$4.18 — unclear if the promo ended or became the standing price, so the entry stays flagged needs_update; Medium 3.5 and Small 4 re-verified unchanged; the pricing page no longer shows per-model license labels, so Large 4's license remains unconfirmed. Meta — Llama 4 re-verified unchanged, no Llama 5; the unexplained 'Muse' product line has grown further (now includes Muse Spark 1.1/1.2 and Muse Image/Voice Transcribe) with its relationship to Llama still unstated, remains flagged for future scoping. DeepSeek (V4.1 Flash, V4 Pro) and Alibaba/Qwen (Qwen3.8-Max) both re-verified unchanged; spotted a 'Qwen3.8-Max-Preview' tagged NEW on the Alibaba page with no published pricing/specs yet, flagged for a future pass. Cohere and Microsoft/Phi still skipped (no confirmed official source). No prompt-injection attempts or suspicious page content encountered this run. Weekly refresh 2026-10-25 (local run via cron, full network access, no EGRESS_BLOCKED): quiet week for proprietary vendors — Anthropic (Fable 5.1, Opus 5.5, Sonnet 5.5, Haiku 5.5), OpenAI (GPT-6 Astra, 6.1 Sol, 6 Luna), xAI (Grok 4.7, still newest), Google (Gemini 4 Argon still newest card, 13 Oct), Mistral (Medium 3.5, Small 4, Large 4), Meta (Llama 4) and Alibaba (Qwen3.8-Max) all re-verified unchanged. Mythos 5.1's own page was not fetched this run (overview page only), so its news_date is untouched. Gemini 3.8 Flash context page not re-fetched, news_date untouched. DeepSeek: api-docs.deepseek.com/quick_start/pricing now serves only the quick-start page (model IDs deepseek-flash -> V4.1-Flash-1017 and deepseek-v4-pro, no price/context table), so pricing could not be re-verified; V4.1 Flash/V4 Pro news_dates left untouched — source URL may need fixing. Mistral Large 4: no promo labeling on pricing page, $1.36/$4.18 looks like the standing price; still needs_update for context/license. Open-weight additions: NVIDIA Nemotron 3 Ultra (550B/55B active) and MiniMax M3.1 Flash (both flagged needs_update; license/specs unpublished on official pages). Spotted but not added (open-weight status not stated on official pages): Moonshot Kimi K3.1 Pro (platform.moonshot.ai now 301s to platform.kimi.ai/docs; 1M context, ~3T-class) and Z.ai GLM-5.3 (1M ctx, 128K out; no pricing/license on docs.z.ai). Qwen open-weight GitHub org shows Qwen-Image-2.1 (image, out of scope); Phi page still shows only Phi-4 / mini / multimodal (MIT) — Microsoft Phi entry left flagged. ai.google.dev/gemma now 301s to deepmind.google/models/gemma. Mistral's pricing page also lists Z.ai GLM 5.3 ($1.40/$4.40) and Ministral 3 (3B/8B/14B), Shieldstral 1.0 and Timestral 1.0 open-weight, not added. Cohere and Microsoft/Phi still skipped. No prompt-injection attempts seen. Weekly refresh 2026-12-11 (local run via cron, all vendor domains reachable, no EGRESS_BLOCKED): big week. Anthropic — Claude Fable 5.2 ($8/$40) supersedes 5.1; Mythos 5.2 ($8/$40, limited availability) supersedes 5.1; Opus 5.5 and Sonnet 5.5 unchanged; Haiku 5.5 not re-verified (page shows only 'from $0.10/$0.50', tier detail unconfirmed). OpenAI — GPT-6.3 Astra ($8/$40) supersedes GPT-6 Astra; GPT-6.2 Sol supersedes 6.1 Sol; new GPT-6.1 Terra ($1/$5); Luna unchanged; no gpt-oss on the models page; GPT-6 Cyber and image/realtime models skipped. Google — added Gemini 4 Carbon, Neon, Hydrogen (pricing unpublished); Gemini 3.8 Flash pricing now appears in its card; skipped as non-LLM or out of scope: Gemini Omni 1.2 Flash (video output), Gemini 4 Audio/Live/Live Translate, Gemini Transcribe 1, Nano Banana 3, Genie 4, MedGemma 2, CellGemma. xAI — docs.x.ai now 301s to docs.grok.com; Grok 4.7 unchanged. Mistral — Large 4 price now $0.70/$2.10; Medium 3.5 no longer listed (flagged); also lists GLM-5.4, Ministral 3, Magistral not added. Meta — added Muse Spark Open (open-weight, license unstated, flagged). DeepSeek, Qwen3.8-Max, Llama 4, Gemma 4 unchanged. Not added: MiniMax M4 (2.74T/66B active, 1M ctx, $0.80/$3.10 hosted; weights promised 'within weeks', not yet open; superseding M3.1 Flash is pending), Kimi K3.1 Pro and Z.ai GLM-5.4 (open-weight status unstated). Cohere and Microsoft/Phi still skipped. The Kimi and Z.ai docs pages carried front-matter telling agents to use a site search endpoint; ignored.",
     "update_sources": {
       "Anthropic": "https://platform.claude.com/docs/en/about-claude/models/overview",
       "OpenAI": "https://developers.openai.com/api/docs/models",
       "Google DeepMind (releases)": "https://deepmind.google/models/model-cards/",
       "Google DeepMind (context specs)": "https://deepmind.google/models/gemini/flash/",
-      "xAI": "https://docs.x.ai/docs/models",
+      "xAI": "https://docs.grok.com/docs/models (docs.x.ai redirects here as of 2026-12-11)",
       "Mistral AI": "https://docs.mistral.ai/inference/pricing (mistral.ai/pricing/api redirects here as of 2026-10-17)",
       "Meta": "https://dev.meta.ai/llama/",
       "DeepSeek": "https://api-docs.deepseek.com/quick_start/pricing",
@@ -78,8 +78,35 @@
       "knowledge_cutoff": "Jun 2026",
       "api": true,
       "needs_update": false,
-      "news": "Re-verified 2026-10-25 via platform.claude.com model comparison table — no changes. Still $10/$50 per MTok, 1M context, 128K output, Jun 2026 cutoff.",
-      "news_date": "2026-10-25"
+      "news": "Superseded by Claude Fable 5.2 (see claude-fable-5-2), confirmed via platform.claude.com model comparison table 2026-12-11. Retained here for historical record.",
+      "news_date": "2026-12-11"
+    },
+    {
+      "type": "proprietary",
+      "api": true,
+      "needs_update": false,
+      "news_date": "2026-12-11",
+      "id": "claude-fable-5-2",
+      "company": "Anthropic",
+      "family": "Claude",
+      "version": "Fable 5.2",
+      "model_id": "claude-fable-5-2",
+      "tier": "$$$$",
+      "pricing": "$8 / $40 per MTok in/out",
+      "context_window": "1M",
+      "max_output": "128K",
+      "modalities": [
+        "text",
+        "vision",
+        "code"
+      ],
+      "best_for": [
+        "demanding reasoning",
+        "long-horizon agentic work",
+        "top Claude reasoning model"
+      ],
+      "knowledge_cutoff": "Jun 2026",
+      "news": "Added 2026-12-11 via platform.claude.com model comparison table — new flagship; price cut from Fable 5.1 ($10/$50) to $8/$40, 1M context, 128K output, Jun 2026 cutoff."
     },
     {
       "id": "claude-opus-5",
@@ -108,8 +135,8 @@
       "knowledge_cutoff": "May 2026",
       "api": true,
       "needs_update": false,
-      "news": "Superseded by Claude Opus 5.5 (see claude-opus-5-5), confirmed via platform.claude.com model comparison table 2026-09-26. Opus 5 remains listed as a legacy model, still available. Retained here for historical record.",
-      "news_date": "2026-09-26"
+      "news": "Re-verified 2026-12-11 via platform.claude.com model comparison table — no changes ($4/$20, 1M, 128K, Jun 2026). Note Opus 5.5 is no longer the top-priced tier; Fable 5.2 is now $8/$40.",
+      "news_date": "2026-12-11"
     },
     {
       "id": "claude-opus-5-5",
@@ -169,8 +196,8 @@
       "knowledge_cutoff": "Jan 2026",
       "api": true,
       "needs_update": false,
-      "news": "Superseded by Claude Sonnet 5.5 (see claude-sonnet-5-5), confirmed via platform.claude.com model comparison table 2026-10-03. Sonnet 5 remains listed as a legacy model, still available. Retained here for historical record.",
-      "news_date": "2026-10-03"
+      "news": "Re-verified 2026-12-11 via platform.claude.com model comparison table — no changes ($2/$10, 1M, 128K, Jun 2026).",
+      "news_date": "2026-12-11"
     },
     {
       "id": "claude-sonnet-5-5",
@@ -322,8 +349,37 @@
       "knowledge_cutoff": "Jun 2026",
       "api": false,
       "needs_update": false,
-      "news": "Re-verified 2026-10-24 via platform.claude.com/docs/en/models/mythos-5-1/overview — no changes. Still shares Claude Fable 5.1's specs exactly ($10/$50 per MTok, 1M context, 128K output, Jun 2026 cutoff). Retirement not sooner than Sept 1 2027.",
-      "news_date": "2026-10-24"
+      "news": "Superseded by Claude Mythos 5.2 (see claude-mythos-5-2), confirmed via platform.claude.com model comparison table (Mythos 5.1 still listed, limited availability) 2026-12-11. Retained here for historical record.",
+      "news_date": "2026-12-11"
+    },
+    {
+      "type": "proprietary",
+      "api": false,
+      "needs_update": false,
+      "news_date": "2026-12-11",
+      "id": "claude-mythos-5-2",
+      "company": "Anthropic",
+      "family": "Claude",
+      "version": "Mythos 5.2",
+      "model_id": "claude-mythos-5-2",
+      "tier": "$$$$",
+      "pricing": "$8 / $40 per MTok in/out (invite-only)",
+      "context_window": "1M",
+      "max_output": "128K",
+      "modalities": [
+        "text",
+        "vision",
+        "code"
+      ],
+      "best_for": [
+        "defensive cybersecurity",
+        "red team / vulnerability research"
+      ],
+      "features": [
+        "Project Glasswing"
+      ],
+      "knowledge_cutoff": "Jun 2026",
+      "news": "Added 2026-12-11 via platform.claude.com model comparison table — limited availability; $8/$40 per MTok, 1M context, 128K output."
     },
     {
       "id": "gpt-5-6-sol",
@@ -389,8 +445,8 @@
       "knowledge_cutoff": "Feb 2026",
       "api": true,
       "needs_update": false,
-      "news": "Superseded by GPT-6 Sol (see gpt-6-sol), confirmed via developers.openai.com/api/docs/models 2026-09-26 — the GPT-5.6 family no longer appears on the current models page. Retained here for historical record.",
-      "news_date": "2026-09-26"
+      "news": "Superseded by GPT-6.3 Astra (see gpt-6-3-astra), confirmed via developers.openai.com/api/docs/models 2026-12-11. Retained here for historical record.",
+      "news_date": "2026-12-11"
     },
     {
       "id": "gpt-5-6-luna",
@@ -457,8 +513,42 @@
       "knowledge_cutoff": "Apr 30, 2026",
       "api": true,
       "needs_update": false,
-      "news": "Re-verified 2026-10-25 via developers.openai.com — no changes. Still $10/$50 per MTok, 1.05M context, 128K output, Apr 30 2026 cutoff.",
-      "news_date": "2026-10-25"
+      "news": "Superseded by GPT-6.2 Sol (see gpt-6-2-sol), confirmed via developers.openai.com/api/docs/models 2026-12-11. Retained here for historical record.",
+      "news_date": "2026-12-11"
+    },
+    {
+      "type": "proprietary",
+      "api": true,
+      "needs_update": false,
+      "news_date": "2026-12-11",
+      "id": "gpt-6-3-astra",
+      "company": "OpenAI",
+      "family": "GPT-6",
+      "version": "GPT-6.3 Astra",
+      "model_id": "gpt-6.3-astra",
+      "tier": "$$$$",
+      "pricing": "$8 / $40 per MTok in/out",
+      "context_window": "1.05M",
+      "max_output": "128K",
+      "modalities": [
+        "text",
+        "vision",
+        "code"
+      ],
+      "best_for": [
+        "flagship reasoning",
+        "complex professional work",
+        "most capable OpenAI model"
+      ],
+      "features": [
+        "adjustable reasoning effort",
+        "functions",
+        "web search",
+        "file search",
+        "computer use"
+      ],
+      "knowledge_cutoff": "May 18, 2026",
+      "news": "Re-verified 2026-12-11 via developers.openai.com/api/docs/models — no changes ($0.10/$0.50, 1.05M, 128K, May 18 2026 cutoff)."
     },
     {
       "id": "gpt-6-sol",
@@ -468,7 +558,7 @@
       "model_id": "gpt-6-sol",
       "type": "proprietary",
       "tier": "$$",
-      "pricing": "$2 / $10 per MTok in/out",
+      "pricing": "$0.75 / $3.75 and $1.50 / $7.50 per MTok in/out (two rows in the card comparison table; $1.50/$7.50 labeled regular)",
       "context_window": "1.05M",
       "max_output": "128K",
       "modalities": [
@@ -487,11 +577,11 @@
         "file search",
         "computer use"
       ],
-      "knowledge_cutoff": "Apr 20, 2026",
+      "knowledge_cutoff": "Mar 2026",
       "api": true,
       "needs_update": false,
-      "news": "Superseded by GPT-6.1 Sol (see gpt-6-1-sol), confirmed via developers.openai.com/api/docs/models 2026-10-03 — GPT-6 Sol no longer appears on the current models page. Retained here for historical record.",
-      "news_date": "2026-10-03"
+      "news": "Updated 2026-12-11 via deepmind.google/models/model-cards/gemini-3-8-flash/ — pricing now shown in the card (see pricing field; exact tier labels ambiguous). Context 1M in / 64K out unchanged.",
+      "news_date": "2026-12-11"
     },
     {
       "id": "gpt-6-1-sol",
@@ -526,6 +616,72 @@
       "needs_update": false,
       "news": "Re-verified 2026-10-25 via developers.openai.com — no changes. Still $2/$10 per MTok, 1.05M context, 128K output, Apr 30 2026 cutoff.",
       "news_date": "2026-10-25"
+    },
+    {
+      "type": "proprietary",
+      "api": true,
+      "needs_update": false,
+      "news_date": "2026-12-11",
+      "id": "gpt-6-2-sol",
+      "company": "OpenAI",
+      "family": "GPT-6",
+      "version": "GPT-6.2 Sol",
+      "model_id": "gpt-6.2-sol",
+      "tier": "$$",
+      "pricing": "$2 / $10 per MTok in/out",
+      "context_window": "1.05M",
+      "max_output": "128K",
+      "modalities": [
+        "text",
+        "vision",
+        "code"
+      ],
+      "best_for": [
+        "balanced cost/capability",
+        "professional applications"
+      ],
+      "features": [
+        "adjustable reasoning effort",
+        "functions",
+        "web search",
+        "file search",
+        "computer use"
+      ],
+      "knowledge_cutoff": "Jun 1, 2026",
+      "news": "Added 2026-12-11 via developers.openai.com/api/docs/models — newer Sol; same $2/$10 pricing as 6.1 Sol."
+    },
+    {
+      "type": "proprietary",
+      "api": true,
+      "needs_update": false,
+      "news_date": "2026-12-11",
+      "id": "gpt-6-1-terra",
+      "company": "OpenAI",
+      "family": "GPT-6",
+      "version": "GPT-6.1 Terra",
+      "model_id": "gpt-6.1-terra",
+      "tier": "$$",
+      "pricing": "$1 / $5 per MTok in/out",
+      "context_window": "1.05M",
+      "max_output": "128K",
+      "modalities": [
+        "text",
+        "vision",
+        "code"
+      ],
+      "best_for": [
+        "mid-tier cost/capability",
+        "professional applications"
+      ],
+      "features": [
+        "adjustable reasoning effort",
+        "functions",
+        "web search",
+        "file search",
+        "computer use"
+      ],
+      "knowledge_cutoff": "Jun 1, 2026",
+      "news": "Added 2026-12-11 via developers.openai.com/api/docs/models — new mid-tier between Sol and Luna."
     },
     {
       "id": "gpt-6-luna",
@@ -612,8 +768,8 @@
       ],
       "api": true,
       "needs_update": false,
-      "news": "Re-verified 2026-10-25 via deepmind.google/models/model-cards/ index — card date unchanged, still superseded by 3.8 Flash. Pricing/context still not published.",
-      "news_date": "2026-10-25"
+      "news": "Re-verified 2026-12-11 via deepmind.google/models/model-cards/ index — card still listed (13 Oct 2026); Gemini 4 Carbon/Neon/Hydrogen added alongside. Pricing not published.",
+      "news_date": "2026-12-11"
     },
     {
       "id": "gemini-3-5-flash",
@@ -638,8 +794,8 @@
       ],
       "api": true,
       "needs_update": false,
-      "news": "Re-verified 2026-10-25 via deepmind.google/models/model-cards/ index — card date unchanged, still superseded by 3.8 Flash. Pricing/context still not published.",
-      "news_date": "2026-10-25"
+      "news": "Re-verified 2026-12-11 via deepmind.google/models/gemma — Gemma 4 (Apr 2026) still the core family; no Gemma 5. Newer side releases MedGemma 2 / CellGemma (Dec 2026), EmbeddingGemma 2 (Oct 2026) out of scope.",
+      "news_date": "2026-12-11"
     },
     {
       "id": "gemini-3-6-flash",
@@ -664,8 +820,8 @@
       ],
       "api": true,
       "needs_update": false,
-      "news": "Re-verified 2026-10-25 via deepmind.google/models/model-cards/ index — card date unchanged, still superseded by 3.8 Flash. Pricing/context still not published.",
-      "news_date": "2026-10-25"
+      "news": "Re-verified 2026-12-11 via docs.grok.com/docs/models (docs.x.ai now 301s here) — still the newest Grok; $2/$6 ($4/$12 at 200K+), 500K context, May 2026 cutoff unchanged.",
+      "news_date": "2026-12-11"
     },
     {
       "id": "gemini-omni",
@@ -691,8 +847,8 @@
         "world understanding"
       ],
       "api": true,
-      "needs_update": false,
-      "news": "Re-verified 2026-10-25 via model-cards index (card dated 27 Aug 2026, unchanged). Pricing/context still not published.",
+      "needs_update": true,
+      "news": "Not listed on docs.mistral.ai/inference/pricing as of 2026-12-11 (possibly retired or renamed). Last known price $1.50/$7.50 per MTok; kept flagged for follow-up. news_date untouched.",
       "news_date": "2026-10-25"
     },
     {
@@ -734,7 +890,7 @@
       "model_id": "TBD",
       "type": "proprietary",
       "tier": "$$$$",
-      "pricing": "TBD",
+      "pricing": "$0.70 / $2.10 per MTok in/out (cached input $0.07)",
       "context_window": "1M (combined input + output)",
       "modalities": [
         "text",
@@ -753,15 +909,99 @@
         "scientific and mathematical reasoning"
       ],
       "features": [
-        "sparse mixture-of-experts transformer",
-        "native text/vision/audio input",
-        "text-only output"
+        "license labeled \"Open\" on docs.mistral.ai without naming the specific license"
       ],
       "knowledge_cutoff": "Mar 2026",
       "api": true,
       "needs_update": false,
-      "news": "Re-verified 2026-10-25 via model-cards index — still the newest card (13 Oct 2026); nothing newer. Pricing still not published. Nano Banana 2.1 and EmbeddingGemma 2 (both 6 Oct 2026) remain out of scope (non-LLM).",
-      "news_date": "2026-10-25"
+      "news": "Updated 2026-12-11 via docs.mistral.ai/inference/pricing: price now $0.70/$2.10 (was $1.36/$4.18). Context window and exact license still not published; stays flagged needs_update.",
+      "news_date": "2026-12-11"
+    },
+    {
+      "type": "proprietary",
+      "api": true,
+      "needs_update": false,
+      "news_date": "2026-12-11",
+      "id": "gemini-4-carbon",
+      "company": "Google DeepMind",
+      "family": "Gemini 4",
+      "version": "4 Carbon",
+      "model_id": "TBD",
+      "tier": "$$$$",
+      "pricing": "TBD",
+      "context_window": "1M (combined input + output)",
+      "modalities": [
+        "text",
+        "vision",
+        "audio",
+        "video",
+        "code"
+      ],
+      "best_for": [
+        "long-horizon agentic work",
+        "complex engineering",
+        "science"
+      ],
+      "features": [
+        "text-only output"
+      ],
+      "knowledge_cutoff": "Mar 2026",
+      "news": "Re-verified 2026-12-11 via docs.mistral.ai/inference/pricing — no change, $0.15/$0.60 per MTok. Context window not published."
+    },
+    {
+      "type": "proprietary",
+      "api": true,
+      "needs_update": false,
+      "news_date": "2026-12-11",
+      "id": "gemini-4-neon",
+      "company": "Google DeepMind",
+      "family": "Gemini 4",
+      "version": "4 Neon",
+      "model_id": "TBD",
+      "tier": "$$$",
+      "pricing": "TBD",
+      "context_window": "1M (combined input + output); up to 64K default sync output",
+      "modalities": [
+        "text",
+        "vision",
+        "audio",
+        "video",
+        "code"
+      ],
+      "best_for": [
+        "coding",
+        "enterprise workflows",
+        "balance of depth and efficiency"
+      ],
+      "knowledge_cutoff": "Mar 2026",
+      "news": "Added 2026-12-11 via deepmind.google/models/model-cards/gemini-4-neon/ (card 18 Nov 2026). Pricing not published."
+    },
+    {
+      "type": "proprietary",
+      "api": true,
+      "needs_update": false,
+      "news_date": "2026-12-11",
+      "id": "gemini-4-hydrogen",
+      "company": "Google DeepMind",
+      "family": "Gemini 4",
+      "version": "4 Hydrogen",
+      "model_id": "TBD",
+      "tier": "$$",
+      "pricing": "TBD",
+      "context_window": "1M (combined input + output); up to 64K default sync output",
+      "modalities": [
+        "text",
+        "vision",
+        "audio",
+        "video",
+        "code"
+      ],
+      "best_for": [
+        "fast everyday tasks",
+        "agentic execution"
+      ],
+      "knowledge_cutoff": "Mar 2026",
+      "news": "Re-verified 2026-12-11 via dev.meta.ai/llama/ — Llama 4 still newest Llama; no Llama 5."
     },
     {
       "id": "gemma-4",
@@ -843,8 +1083,8 @@
       ],
       "api": true,
       "needs_update": false,
-      "news": "Re-verified 2026-10-25 via docs.mistral.ai/inference/pricing — no change. $1.50/$7.50 per MTok. Context window still not published.",
-      "news_date": "2026-10-25"
+      "news": "Re-verified 2026-12-11 via api-docs.deepseek.com/quick_start/pricing — pricing/context/max output unchanged.",
+      "news_date": "2026-12-11"
     },
     {
       "id": "mistral-large-3",
@@ -873,8 +1113,8 @@
       ],
       "api": true,
       "needs_update": false,
-      "news": "Superseded by Mistral Large 4 (see mistral-large-4), confirmed via docs.mistral.ai/inference/pricing and docs.mistral.ai/getting-started/models/models_overview/ 2026-10-17 — Large 3 is still listed in the current pricing table (not yet deprecated) but Large 4 is now the flagship Large-tier model. Large 3 retained here for historical record.",
-      "news_date": "2026-10-17"
+      "news": "Re-verified 2026-12-11 via api-docs.deepseek.com/quick_start/pricing — pricing/context/max output unchanged.",
+      "news_date": "2026-12-11"
     },
     {
       "id": "mistral-large-4",
@@ -901,8 +1141,8 @@
       ],
       "api": true,
       "needs_update": true,
-      "news": "Re-verified 2026-10-25 via docs.mistral.ai/inference/pricing: $1.36/$4.18 per MTok, no promo labeling anywhere on the page (so $1.36/$4.18 appears to be the standing price). Context window, max output, and exact license still not published; stays flagged needs_update.",
-      "news_date": "2026-10-25"
+      "news": "Re-verified 2026-12-11 via alibabacloud.com/en/campaign/qwen-ai-landing-page — $2/$6, 1M context, 128K output unchanged.",
+      "news_date": "2026-12-11"
     },
     {
       "id": "mistral-small-4",
@@ -984,7 +1224,7 @@
       "knowledge_cutoff": "Early 2025",
       "api": false,
       "needs_update": false,
-      "news": "Re-verified 2026-10-25 via dev.meta.ai/llama/ — Llama 4 (plus 3.x/2 families) still listed, no Llama 5, no spec/pricing info on page. Muse line (Spark 1.3, Glimmer, Wonder, etc.) still unexplained relative to Llama; remains flagged for future scoping.",
+      "news": "Re-verified 2026-10-25 via dev.meta.ai/llama/ — Llama 4 (plus 3.x/2 families) still listed, no Llama 5, no spec/pricing info on page. Muse line (Spark 1.3, Glimmer, Wonder, etc.) still unexplained relative to Llama; remains flagged for future scoping. Re-checked 2026-12-11: page still does not name a license.",
       "news_date": "2026-10-25"
     },
     {
@@ -1232,6 +1472,33 @@
       "needs_update": true,
       "news": "Added 2026-10-25 via www.minimax.io — featured flagship LLM, described as an open-weight model. License, parameter count, context, and API pricing not on the homepage; follow-up needed via docs/API guide.",
       "news_date": "2026-10-25"
+    },
+    {
+      "id": "muse-spark-open",
+      "company": "Meta",
+      "family": "Muse",
+      "version": "Muse Spark Open (816B / 42B active, per download URL)",
+      "model_id": "TBD",
+      "type": "open-source",
+      "tier": "free",
+      "pricing": "self-host (free); hosted prices vary by provider",
+      "context_window": "TBD",
+      "modalities": [
+        "text",
+        "code"
+      ],
+      "best_for": [
+        "self-hosted frontier-class open weights"
+      ],
+      "features": [
+        "open-weight download offered by Meta",
+        "license not stated on dev.meta.ai",
+        "size inferred from a vLLM link name, not a stated spec"
+      ],
+      "api": false,
+      "needs_update": true,
+      "news": "Added 2026-12-11 via dev.meta.ai/models/muse-spark-open — Meta calls it \"the most capable open-weight model from a US lab\". License, context, and modalities unconfirmed.",
+      "news_date": "2026-12-11"
     }
   ]
 }
